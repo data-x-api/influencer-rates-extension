@@ -1,0 +1,17 @@
+{
+  "name": "dataxapi-creators-source",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/extension-creators",
+    "apps/extension",
+    "definitions"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @dataxapi/extension-creators"
+  },
+  "engines": {
+    "node": "24.x",
+    "npm": ">=11"
+  }
+}
