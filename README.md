@@ -71,6 +71,7 @@
 
 - [小红书蒲公英接口](https://dataxapi.com/zh/apis/xiaohongshu/pgy/?ref=gh-influencer-rates-extension)、[抖音星图接口](https://dataxapi.com/zh/apis/douyin/xingtu/?ref=gh-influencer-rates-extension)：同一把 Key、同样的价，可以写进代码，也能用 MCP 接进 AI
 - [怎么查小红书蒲公英博主报价和粉丝画像](https://dataxapi.com/zh/guides/xiaohongshu-pgy-creator-rates/?ref=gh-influencer-rates-extension)
+- 用命令行查，或让 AI 助手替你查：[xiaohongshu-douyin-influencer-rates](https://github.com/data-x-api/xiaohongshu-douyin-influencer-rates)，条件一样，存成 CSV
 - 要导出评论、作品和视频文字稿，用[另一个插件](https://github.com/data-x-api/comment-exporter-extension)
 
 ## 从源码构建
@@ -129,6 +130,8 @@ At the [current prices](https://dataxapi.com/pricing/?ref=gh-influencer-rates-ex
 | Look up a list of 10 | $0.4 | $0.004 by Xingtu link, $0.064 by profile link |
 | Add one creator's audience | $0.04 | $0.004 |
 | Add one creator's last 30 days | $0.04 everyday notes, $0.04 sponsored notes | $0.004 |
+
+Prefer the command line? [xiaohongshu-douyin-influencer-rates](https://github.com/data-x-api/xiaohongshu-douyin-influencer-rates) does the same search and writes a CSV.
 
 The panel and the column names are in English. Keywords, categories and places are searched in Chinese; categories and places are picked from a list.
 
